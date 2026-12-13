@@ -1,7 +1,7 @@
 # Somasekhar Reddy Danda
 
 **AI/ML Engineer @ Tech Mahindra | Agentic AI, Hybrid RAG, Production ML & Cloud MLOps**  
-Chennai, India · [LinkedIn](https://www.linkedin.com/in/somasekhardanda)
+Chennai, India · [LinkedIn](https://www.linkedin.com/in/somasekhardanda) ·[Github](github.com/somasekharreddydanda)
 
 ---
 
