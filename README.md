@@ -1,42 +1,33 @@
 # Somasekhar Reddy Danda
 
-**AI/ML Engineer @ Tech Mahindra | Agentic AI, Hybrid RAG, Production ML & Cloud MLOps**  
-Chennai, India · [LinkedIn](https://www.linkedin.com/in/somasekhardanda) ·[Github](github.com/somasekharreddydanda)
+**AI/ML Engineer at Tech Mahindra** · Chennai, India · [LinkedIn](https://www.linkedin.com/in/somasekhardanda) · [GitHub](https://github.com/somasekharreddydanda)
 
----
+I build Python applications that help financial services teams investigate support tickets. At Tech Mahindra, I work on hybrid retrieval and LLM evaluation. I also contribute to agent workflows that require human approval before sensitive actions.
 
-### About Me
+I’m especially interested in how teams answer two questions before shipping an AI change. Did the system retrieve the right evidence? Did the agent take only the actions it was allowed to take?
 
-AI/ML Engineer with 2+ years of hands-on production experience at **Tech Mahindra**, building enterprise **Agentic AI**, **Hybrid RAG**, fine-tuned intent routers, and automated LLM evaluation systems on AWS, alongside cloud-native AIOps and MLOps platforms across GCP and PyTorch.
+## Independent projects
 
-- **GenAI & Agentic Systems:** Stateful LangGraph workflows, Model Context Protocol (MCP) tool servers with idempotency and Human-in-the-Loop (HITL) approval gates, RBAC-enforced hybrid retrieval (`pgvector` + BM25 + RRF + reranking), LoRA/PEFT fine-tuning, and semantic caching.
-- **ML, Deep Learning & Data Engineering:** Event-time streaming telemetry (Kafka / Apache Beam), BigQuery & DuckDB window/CTE feature stores, calibrated XGBoost + TreeSHAP, PyTorch LSTM & Autoencoders, rolling-origin backtesting, MLflow tracking, and PSI/KS drift monitoring.
+Start with **[AegisOps](https://github.com/somasekharreddydanda/aegis-ops-agent)** for a ticket investigation workflow or **[EvalGate](https://github.com/somasekharreddydanda/evalgate-llm)** for a small command-line tool that tests model changes.
 
----
+| Project | Engineering question | Implementation |
+| --- | --- | --- |
+| [AegisOps](https://github.com/somasekharreddydanda/aegis-ops-agent) | How can an agent investigate a payment issue while respecting access permissions? | Hybrid search, LangGraph, MCP, human approval · [Code](https://github.com/somasekharreddydanda/aegis-ops-agent/blob/main/eval/run_eval.py) |
+| [EvalGate](https://github.com/somasekharreddydanda/evalgate-llm) | How can a team catch a retrieval or tool-use regression before merging a change? | Python CLI, paired bootstrap comparisons, CI · [Code](https://github.com/somasekharreddydanda/evalgate-llm/blob/main/src/evalgate/cli.py) |
+| [Nova Sync](https://github.com/somasekharreddydanda/nova-sync) | What happens when one application fails halfway through a multi-system update? | Schema matching, approval checkpoints, rollback · [Code](https://github.com/somasekharreddydanda/nova-sync/blob/main/evaluation/run_eval.py) |
+| [NetPulse](https://github.com/somasekharreddydanda/netpulse-incident-ai) | Which detector catches network faults quickly without too many false alarms? | Streaming telemetry, Isolation Forest, PyTorch · [Code](https://github.com/somasekharreddydanda/netpulse-incident-ai/blob/main/benchmarks/anomaly_detector_benchmark.py) |
+| [TelcoGuard](https://github.com/somasekharreddydanda/telco-capacity-risk-mlops) | How can we forecast capacity and flag failure risk without using future data? | Time-based validation, XGBoost, LSTM, drift monitoring · [Code](https://github.com/somasekharreddydanda/telco-capacity-risk-mlops/blob/main/pipelines/train_and_register.py) |
 
-### Featured AI/ML Repositories
+Each repository documents its own test data and evaluation methods. Results refer to those project experiments. Nova Sync is an independent portfolio project, separate from my employer’s internal platform.
 
-| Repository | Domain & Role Signal | Verified Engineering Highlights |
-| :--- | :--- | :--- |
-| [**nova-sync**](https://github.com/somasekharreddydanda/nova-sync) | **Enterprise Agentic Automation** *(Flagship)* | Closed-loop cross-app desired-state reconciliation across PulseCRM, LedgerBill & DeskFlow Support: Hungarian semantic field mapping (`1.0` over `34` cases), LangGraph `AsyncSqliteSaver` HITL approvals, self-healing `v2` DOM form repair, Saga rollbacks, MCP server (6 tools), RBAC/PII/injection firewall (`100%` blocked across `124` eval scenarios), FastAPI + Tailwind dashboard & Prometheus metrics. |
-| [**aegis-ops-agent**](https://github.com/somasekharreddydanda/aegis-ops-agent) | **Agentic AI & Hybrid RAG** *(Flagship)* | RBAC hybrid retrieval (`Recall@5=1.000`, `MRR@5=0.885`), LoRA/PEFT DistilBERT router (`5.51%` trainable params), RBAC semantic cache (`-81.48%` modeled cost/ticket), LangGraph SQLite HITL + 4 idempotent MCP tools, PII/injection guardrails (`100%` block rate), FastAPI Ops Console, AWS Terraform & K8s. |
-| [**netpulse-incident-ai**](https://github.com/somasekharreddydanda/netpulse-incident-ai) | **AIOps & Streaming ML** | Event-time 60s windowing with watermarks & late-event handling, BigQuery/DuckDB EWMA & robust MAD Z-score SQL, Isolation Forest + PyTorch Autoencoder + Role-Z benchmark (`F1=0.9535`), calibrated XGBoost+TreeSHAP severity (`ECE=0.0741`), NetworkX correlation & LangGraph/MCP RCA agent. |
-| [**telco-capacity-risk-mlops**](https://github.com/somasekharreddydanda/telco-capacity-risk-mlops) | **MLOps & Time-Series** | 24h-embargo chronological DuckDB/BigQuery feature store, Optuna XGBoost + Platt calibration (`PR-AUC=0.7602`, ECE `0.1296 -> 0.0718`, `18.33h` lead time), 3-fold rolling-origin PyTorch LSTM capacity backtests (`MAE=2.457`), MLflow promotion gates & PSI/KS drift monitor. |
-| [**evalgate-llm**](https://github.com/somasekharreddydanda/evalgate-llm) | **Open-Source LLMOps CLI** | Pip-installable CI/CD regression gate framework (`evalgate run`, `evalgate compare`) with retrieval/faithfulness/trajectory metrics, paired 1,000-resample 95% bootstrap CIs, and Markdown PR + SARIF 2.1.0 outputs. |
+## Tools I use
 
----
+- **Applications** · Python, SQL, FastAPI, PostgreSQL, pytest, Docker, GitHub Actions
+- **Retrieval and agents** · pgvector, OpenSearch, BM25, reranking, LangGraph, MCP, Amazon Bedrock
+- **Machine learning and infrastructure** · PyTorch, XGBoost, MLflow, BigQuery, AWS ECS Fargate, Terraform
 
-### Core Technical Stack
+## Credentials and training
 
-- **Languages & Backend:** Python, SQL (BigQuery GoogleSQL, PostgreSQL, DuckDB), FastAPI, REST APIs, `asyncio`, `pytest`
-- **GenAI & Agentic AI:** LangGraph, LangChain Core, Model Context Protocol (MCP), RAG, Hybrid Search (BM25 + Dense + RRF), Cross-Encoder Reranking, LoRA/PEFT, Semantic Caching, Guardrails (PII, Prompt Injection, Citation Verification)
-- **ML & Deep Learning:** PyTorch (LSTM, Autoencoders, Transformers), XGBoost, Optuna, Probability Calibration, SHAP (TreeSHAP), Isolation Forest, Rolling-Origin Backtesting
-- **Data, Cloud & MLOps:** AWS (Bedrock, ECS Fargate, RDS `pgvector`, OpenSearch, Redis), GCP (BigQuery, Dataflow, Vertex AI, Cloud Run), Apache Kafka, Apache Beam, Docker, Kubernetes, Terraform, GitHub Actions, MLflow, Prometheus
-
----
-
-### Certifications & Training
-
-- **Microsoft Certified:** Azure AI Engineer Associate (AI-102)
-- **AWS Certified** AI Practitioner
-- **Microsoft Training:** GitHub Copilot (GH-300) · GitHub Advanced Security (GH-500)
+- [AWS Certified AI Practitioner](https://www.credly.com/badges/37744f40-5510-427d-99f0-d4031bb554d0) · Valid through August 2028
+- [Microsoft Certified Azure AI Engineer Associate](https://learn.microsoft.com/en-us/users/somasekharreddydanda-9896/credentials/ae5b055887d72872) · Earned August 2025, expired August 2026
+- Microsoft training in GitHub Copilot (GH-300) and GitHub Advanced Security (GH-500)
